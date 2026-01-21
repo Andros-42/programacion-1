@@ -10,7 +10,14 @@ namespace proyecto_1
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("hola");
+            int x = 1;
+            { 
+          while (x<=10)
+            Console.WriteLine(x);
+                x++;
+
+            }
+
         }
     }
 }
